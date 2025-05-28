@@ -7,7 +7,7 @@
     "test": "echo \"Error: no test specified\" && exit 1",
     "build": "tsc --project tsconfig.json && tsc-alias -p tsconfig.json",
     "start": "node dist/index.js",
-    "demo": "node dist/playground/demo.js"
+    "demo": "pnpm build && node dist/playground/demo.js"
   },
   "keywords": [],
   "author": "",
