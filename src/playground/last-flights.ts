@@ -1,9 +1,9 @@
-import { Nodify } from "@/core";
+import { NodeAPI } from "@/core";
 import { FlightInfo } from "./types/flights";
 import { Collection } from "mongodb";
 
 
-export class LastFlights extends Nodify<FlightInfo> {
+export class LastFlights extends NodeAPI<FlightInfo> {
 
     public constructor(col: Collection<FlightInfo>) {
         super(col);

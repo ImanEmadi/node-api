@@ -1,6 +1,6 @@
 #!/bin/bash
 docker run -d \
-  --name nodify-db \
+  --name nodeapi-db \
   -p 27017:27017 \
-  -v /var/docker-volumes/nodify:/data/db \
+  -v /var/docker-volumes/nodeapi:/data/db \
   mongo

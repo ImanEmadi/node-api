@@ -6,7 +6,7 @@ import { FlightInfo } from './types/flights';
 const app = express();
 app.get("/", (req, res) => { res.send("Healthy!") })
 
-const flights_db = db_client.db("nodify").collection<FlightInfo>("flights")
+const flights_db = db_client.db("nodeapi").collection<FlightInfo>("flights")
 
 const LFInstance = new LastFlights(flights_db);
 LFInstance.handler(app);

@@ -2,7 +2,7 @@ import { db_client } from "@/db/client";
 import { Application } from "express";
 import { Collection, Document, Filter } from "mongodb";
 
-export class Nodify<D extends Document = Document> {
+export class NodeAPI<D extends Document = Document> {
 
     method?: "all" | "get" | "post" | "put" | "delete" | "patch" | "options" | "head"
     resource_name?: string
